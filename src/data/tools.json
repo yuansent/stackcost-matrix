@@ -1292,5 +1292,114 @@
     ],
     "cost_trap_rating": "Medium",
     "affiliate_url": "https://www.mailerlite.com/black-friday-deal?linkId=lp_773897&sourceId=stackcost&tenantId=mailerlite"
+  },
+  {
+    "affiliate_url": "https://webflow.com/",
+    "base_cost_monthly": 15,
+    "best_for": "Content-driven marketing sites and blogs for teams that want a visual builder with a real CMS and can budget for seats and add-ons on top of the Site plan",
+    "category": "hosting-deployment",
+    "category_name": "Hosting & Edge Deployment",
+    "cons": [
+      "Two-axis billing makes the real team bill hard to predict from the headline price",
+      "Basic ($15/mo) has zero CMS — the cheapest plan that can run a blog is Premium at $25/mo",
+      "Code export needs a paid Workspace and does not carry CMS content with it",
+      "Pricing structure changed in May 2026 (CMS + Business merged into Premium, Team tier added) — budget for further changes"
+    ],
+    "cost_trap_rating": "Very High",
+    "free_tier": "Starter: $0 — 2 static pages, 1 GB bandwidth, 50 form submissions/mo, webflow.io subdomain, limited CMS",
+    "headline": "The $15 start is real — but billing runs on two axes: a Site plan per site plus a Workspace plan and $39 seats, and bandwidth overages can force an upgrade",
+    "hidden_costs": [
+      "Two-axis billing: a 3-person team on Premium pays $25/mo for the Site plan plus $39/mo for each extra Full seat — $103/mo before Workspace Core ($19/mo) for code export. Verified on webflow.com/pricing, 2026-12-10.",
+      "Bandwidth add-ons stack fast: the Premium add-on ladder runs +$20/mo per 50 GB (annual billing, +$30 monthly) up to +450 GB. Multiple independent sources (Nov 2026) also describe a surge-protection rule that auto-upgrades the plan after two consecutive months over the bandwidth limit — the pricing page itself does not state this rule, so treat it as reported, not official.",
+      "Code export is a second subscription: it lives only in paid Workspace plans (Core $19/mo and up), not in any Site plan — and exported sites lose their CMS content, so export is not migration.",
+      "Basic ($15/mo) has zero CMS items: blogs, portfolios and case-study libraries must jump to Premium ($25/mo). Free Starter ironically includes limited CMS — there is no cheap CMS step between free and Premium.",
+      "Add-ons have no cap: Optimize $299/mo, Localize $9–$29/mo, Analyze $9/mo and AI credits (2,000/mo) $20/mo all stack monthly. A multilingual site with A/B testing on Premium is $25 + $299 + $29 = $353/mo before seats. Verified on webflow.com/pricing, 2026-12-10.",
+      "Monthly billing costs more than annual: Basic $25/mo and Premium $39/mo per multiple independent sources (Nov 2026) — the pricing page fetched 2026-12-10 shows annual prices only, so treat monthly figures as third-party-checked, not official."
+    ],
+    "id": "webflow",
+    "name": "Webflow",
+    "pricing_model": "Site plan per site + Workspace per seat + add-ons",
+    "pros": [
+      "Deep visual CMS with multi-reference fields and a REST API — closer to a headless CMS than a page builder",
+      "No server maintenance: hosting, SSL, CDN and security are included in the Site plan",
+      "Ecommerce plans include CMS, with 0% transaction fees from Plus ($74/mo) up",
+      "Free Starter lets you prototype with a real (limited) CMS before paying anything"
+    ],
+    "starting_price": "$15/mo Basic (annual billing)",
+    "top_alternatives": []
+  },
+  {
+    "affiliate_url": "https://www.zendesk.com/",
+    "base_cost_monthly": 19,
+    "best_for": "Support teams that need omnichannel plus AI automation in one suite and can budget per-seat add-ons and per-resolution AI on top of the base plan",
+    "category": "productivity-knowledge",
+    "category_name": "Productivity & Knowledge",
+    "cons": [
+      "No free tier — the cheapest paid entry ($19) is email-only",
+      "Add-ons and AI usage can double or triple the seat bill",
+      "Zendesk publishes no formal price list for AI per-resolution charges",
+      "Enterprise pricing is quote-only, so large-team budgets go into negotiation"
+    ],
+    "cost_trap_rating": "High",
+    "free_tier": "No free tier — 14-day trial; startups program offers a 6-month Suite trial for up to 50 agents",
+    "headline": "The $19 start is real — but most teams land on $115 Professional, every add-on is charged per seat, and AI bills per resolution on top",
+    "hidden_costs": [
+      "The $19 to $115 gap: Support Team is email and ticketing only. Skills-based routing, IVR, App Builder, custom reporting and HIPAA all need Professional ($115/agent/mo). The old middle rung, Suite Growth ($89), is discontinued — the pricing page lists only four tiers. Verified on zendesk.com/pricing, 2026-12-10.",
+      "Every add-on multiplies per seat: Copilot $50, Workforce Engagement Bundle $50 and Contact Center $83 per agent/mo (verified on the pricing page), plus QA at $35 per agent/mo (multiple independent sources, Nov 2026). Ten agents on Professional with Copilot + QA + WEM is ($115 + $50 + $35 + $50) x 10 = $2,500/mo — before AI overage and voice.",
+      "AI bills per resolution, and allowances are small: Professional includes roughly $5 of AI credit per agent per month (about 3 pay-as-you-go resolutions) per multiple independent sources (Nov 2026). Overage runs about $1.50 per resolution on committed volume or $2.00 pay-as-you-go — Zendesk publishes no formal price list for this; its FAQ confirms usage-based billing for App Builder, Action Builder and Voice beyond plan allowances.",
+      "Voice is a separate bill: Talk is charged per minute plus $1 per phone number per month (multiple independent sources, Nov 2026), and the Contact Center licence ($83/agent/mo) stacks on top of the Suite plan — minutes blocks must be bought for every agent, not just the ones on the phone.",
+      "Enterprise is quote-only now: the price is no longer published (older guides quoted $169/agent/mo — do not use that figure), and Copilot is bundled into Enterprise. Verified on zendesk.com/pricing, 2026-12-10.",
+      "Monthly billing costs 25–32% more than annual: $25 / $69 / $149 per agent/mo versus $19 / $55 / $115. Verified in the pricing page comparison table, 2026-12-10."
+    ],
+    "id": "zendesk",
+    "name": "Zendesk",
+    "pricing_model": "Per agent per month + per-seat add-ons + pay-per-resolution AI",
+    "pros": [
+      "Full omnichannel suite (email, chat, social, voice) with AI Agents included from Suite Team up",
+      "Copilot and intelligent triage are deeply integrated into the agent workspace",
+      "Startups program: 6 months of Suite free for up to 50 agents",
+      "Enterprise-grade governance, sandbox and custom roles on the top tier"
+    ],
+    "starting_price": "$19/agent/mo Support Team (annual billing; $25 monthly)",
+    "top_alternatives": []
+  },
+  {
+    "affiliate_url": "https://www.brevo.com/",
+    "base_cost_monthly": 9,
+    "best_for": "Senders with large lists and moderate frequency who want volume-based pricing and can watch the contact cap",
+    "category": "email-marketing",
+    "category_name": "Email & Transactional",
+    "cons": [
+      "Contact caps can force an upgrade even when send volume is tiny",
+      "Unused monthly sends expire — irregular senders pay for emails they never send",
+      "Logo removal is a paid add-on on the $9 tier, and marketing automation needs Standard ($18)",
+      "WhatsApp marketing requires the $499 Professional tier"
+    ],
+    "cost_trap_rating": "High",
+    "free_tier": "$0 — 300 emails/day, up to 100,000 contacts, Brevo logo on emails (multiple independent sources, Nov 2026)",
+    "headline": "The $9 start is real — but contact caps auto-upgrade you, unused sends expire at month-end, and WhatsApp hides behind the $499 tier",
+    "hidden_costs": [
+      "Contact caps auto-upgrade you: the 5,000-email Starter tier stores only 500 contacts — confirmed on the live pricing page ('500 contacts included'). Grow past 500 contacts and the plan upgrades even if you send one email a month. The auto-upgrade mechanism itself is reported by multiple independent sources (Nov 2026).",
+      "Unused sends expire at month-end: monthly plan sends do not roll over, even on annual billing. Prepaid credits never expire (confirmed on the pricing page) but cost far more per email — 5,000 credits for $32 is $0.0064 per email, about 3.5x the $0.0018 plan rate.",
+      "Logo removal is a paid add-on on Starter: $10.80/mo on the live pricing page, 2026-12-10 — this resolves the conflicting $9 vs $12 figures in favour of a $12 list price (10% annual discount = $10.80). The real Starter entry price with branding removed is roughly $18–$21/mo.",
+      "WhatsApp is walled behind $499/mo: WhatsApp, popups and push are Professional-only (150,000 emails/mo, 10 seats included). A small shop that wants WhatsApp marketing pays $499/mo, not $9 or $18. Verified on brevo.com/pricing, 2026-12-10.",
+      "Transactional email shares the same quota: password resets and order receipts eat marketing sends. The volume ladder (multiple independent sources, Nov 2026) runs Starter 20,000 emails $32/mo and 100,000 $82/mo; Standard 20,000 $69, 100,000 $139, 500,000 $429; Professional 1,000,000 $999 — so 100,000 transactional emails a month is $82 on Starter, and 1M is $999 on Professional.",
+      "Sales add-ons are priced after all: Sales Essentials $27.92/mo (1 seat included) and Sales Advanced $58.50/mo per user, printed on the live pricing page, 2026-12-10."
+    ],
+    "id": "brevo",
+    "name": "Brevo",
+    "pricing_model": "Per-email-volume tier + contact caps + prepaid credits",
+    "pros": [
+      "Charges by send volume, not list size: a 25,000-contact list sending twice a month runs about $97/mo on Standard vs about $310 on Mailchimp (third-party comparison, Nov 2026)",
+      "Free tier is generous: 300 emails a day and up to 100,000 contacts",
+      "Prepaid email credits never expire — good for irregular senders",
+      "Annual billing is a flat 10% off, and transactional plus marketing email live in one account"
+    ],
+    "starting_price": "$9/mo Starter (5,000 emails/mo; $8.08 annual)",
+    "top_alternatives": [
+      "mailchimp",
+      "activecampaign",
+      "mailerlite"
+    ]
   }
 ]
